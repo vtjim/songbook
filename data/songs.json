@@ -1,8 +1,8 @@
 {
   "site": "Green Mountain Songbook",
   "description": "Standalone songs — verified charts for material outside the Grateful Dead album catalog. Same rules as the album data: every chord checked against a real tab source, with the URL actually read recorded in chordSource, and no lyrics reproduced.",
-  "generated": "2026-10-15",
-  "count": 991,
+  "generated": "2026-10-23",
+  "count": 992,
   "songs": [
     {
       "slug": "24-hours-a-day",
@@ -5138,6 +5138,14 @@
       "artist": "The Allman Brothers Band",
       "key": "",
       "chordCount": 19,
+      "hasChart": true
+    },
+    {
+      "slug": "rockin-in-the-free-world",
+      "title": "Rockin' in the Free World",
+      "artist": "Neil Young",
+      "key": "Em",
+      "chordCount": 8,
       "hasChart": true
     },
     {
