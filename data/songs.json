@@ -1,8 +1,8 @@
 {
   "site": "Green Mountain Songbook",
   "description": "Standalone songs — verified charts for material outside the Grateful Dead album catalog. Same rules as the album data: every chord checked against a real tab source, with the URL actually read recorded in chordSource, and no lyrics reproduced.",
-  "generated": "2026-10-23",
-  "count": 992,
+  "generated": "2026-10-31",
+  "count": 997,
   "songs": [
     {
       "slug": "24-hours-a-day",
@@ -1725,6 +1725,14 @@
       "hasChart": true
     },
     {
+      "slug": "dream-baby",
+      "title": "Dream Baby",
+      "artist": "Roy Orbison",
+      "key": "",
+      "chordCount": 6,
+      "hasChart": true
+    },
+    {
       "slug": "dreaming-my-dreams-with-you",
       "title": "Dreaming My Dreams With You",
       "artist": "John Prine",
@@ -1834,6 +1842,14 @@
       "artist": "Pink Floyd",
       "key": "",
       "chordCount": 9,
+      "hasChart": true
+    },
+    {
+      "slug": "end-of-the-line-traveling-wilburys",
+      "title": "End of the Line",
+      "artist": "Traveling Wilburys",
+      "key": "",
+      "chordCount": 5,
       "hasChart": true
     },
     {
@@ -2370,6 +2386,14 @@
       "artist": "Pink Floyd",
       "key": "",
       "chordCount": 3,
+      "hasChart": true
+    },
+    {
+      "slug": "goodnight-irene",
+      "title": "Goodnight Irene",
+      "artist": "Jerry Garcia Acoustic Band",
+      "key": "C",
+      "chordCount": 6,
       "hasChart": true
     },
     {
@@ -6061,6 +6085,14 @@
       "hasChart": true
     },
     {
+      "slug": "superstition",
+      "title": "Superstition",
+      "artist": "Stevie Wonder",
+      "key": "Ebm",
+      "chordCount": 4,
+      "hasChart": true
+    },
+    {
       "slug": "sweet-jane",
       "title": "Sweet Jane",
       "artist": "The Velvet Underground",
@@ -7042,6 +7074,14 @@
       "artist": "The Clash",
       "key": "D",
       "chordCount": 4,
+      "hasChart": true
+    },
+    {
+      "slug": "train-leaves-here-this-morning",
+      "title": "Train Leaves Here This Morning",
+      "artist": "Eagles",
+      "key": "",
+      "chordCount": 9,
       "hasChart": true
     },
     {
