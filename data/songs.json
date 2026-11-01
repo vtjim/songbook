@@ -2,7 +2,7 @@
   "site": "Green Mountain Songbook",
   "description": "Standalone songs — verified charts for material outside the Grateful Dead album catalog. Same rules as the album data: every chord checked against a real tab source, with the URL actually read recorded in chordSource, and no lyrics reproduced.",
   "generated": "2026-11-01",
-  "count": 997,
+  "count": 1004,
   "songs": [
     {
       "slug": "24-hours-a-day",
@@ -3485,6 +3485,14 @@
       "hasChart": true
     },
     {
+      "slug": "kansas-city",
+      "title": "Kansas City",
+      "artist": "Wilbert Harrison",
+      "key": "",
+      "chordCount": 4,
+      "hasChart": true
+    },
+    {
       "slug": "keep-off-the-grass",
       "title": "Keep Off The Grass",
       "artist": "Todd Snider",
@@ -5173,6 +5181,14 @@
       "hasChart": true
     },
     {
+      "slug": "rockin-pneumonia-and-the-boogie-woogie-flu",
+      "title": "Rockin' Pneumonia and the Boogie Woogie Flu",
+      "artist": "Johnny Rivers",
+      "key": "C",
+      "chordCount": 8,
+      "hasChart": true
+    },
+    {
       "slug": "rocky-mountain-time",
       "title": "Rocky Mountain Time",
       "artist": "John Prine",
@@ -5501,6 +5517,14 @@
       "hasChart": true
     },
     {
+      "slug": "sharp-dressed-man",
+      "title": "Sharp Dressed Man",
+      "artist": "ZZ Top",
+      "key": "",
+      "chordCount": 9,
+      "hasChart": true
+    },
+    {
       "slug": "she-came-in-through-the-bathroom-window",
       "title": "She Came In Through The Bathroom Window",
       "artist": "The Beatles",
@@ -5821,6 +5845,14 @@
       "hasChart": true
     },
     {
+      "slug": "somewhere-over-the-rainbow",
+      "title": "Somewhere Over the Rainbow",
+      "artist": "Eva Cassidy",
+      "key": "",
+      "chordCount": 9,
+      "hasChart": true
+    },
+    {
       "slug": "somewhere-someones-falling-in-love",
       "title": "Somewhere Someones Falling In Love",
       "artist": "John Prine",
@@ -5970,6 +6002,14 @@
       "artist": "Todd Snider",
       "key": "",
       "chordCount": 6,
+      "hasChart": true
+    },
+    {
+      "slug": "stealin",
+      "title": "Stealin'",
+      "artist": "Jerry Garcia",
+      "key": "",
+      "chordCount": 4,
       "hasChart": true
     },
     {
@@ -6565,6 +6605,14 @@
       "hasChart": true
     },
     {
+      "slug": "the-midnight-special",
+      "title": "The Midnight Special",
+      "artist": "Creedence Clearwater Revival",
+      "key": "D",
+      "chordCount": 10,
+      "hasChart": true
+    },
+    {
       "slug": "the-mighty-quinn",
       "title": "The Mighty Quinn",
       "artist": "Manfred Mann",
@@ -7042,6 +7090,14 @@
       "artist": "The Band",
       "key": "",
       "chordCount": 11,
+      "hasChart": true
+    },
+    {
+      "slug": "tomorrow-is-forever",
+      "title": "Tomorrow is Forever",
+      "artist": "Dolly Parton",
+      "key": "",
+      "chordCount": 3,
       "hasChart": true
     },
     {
