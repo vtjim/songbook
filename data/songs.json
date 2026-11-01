@@ -1,7 +1,7 @@
 {
   "site": "Green Mountain Songbook",
   "description": "Standalone songs — verified charts for material outside the Grateful Dead album catalog. Same rules as the album data: every chord checked against a real tab source, with the URL actually read recorded in chordSource, and no lyrics reproduced.",
-  "generated": "2026-10-31",
+  "generated": "2026-11-01",
   "count": 997,
   "songs": [
     {
@@ -1846,7 +1846,7 @@
     },
     {
       "slug": "end-of-the-line-traveling-wilburys",
-      "title": "End of the Line",
+      "title": "End of the Line (Traveling Wilburys)",
       "artist": "Traveling Wilburys",
       "key": "",
       "chordCount": 5,
