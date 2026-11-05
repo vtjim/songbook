@@ -1,0 +1,23 @@
+{
+  "slug": "hey-joe",
+  "title": "Hey Joe",
+  "sourceTitle": "Hey Joe",
+  "artist": "Jimi Hendrix",
+  "year": null,
+  "key": "G",
+  "instrumental": false,
+  "chords": [
+    "C#4/E",
+    "Em7",
+    "E",
+    "C",
+    "G",
+    "D",
+    "A"
+  ],
+  "numbers": [],
+  "links": {},
+  "chordSource": "https://tabs.ultimate-guitar.com/tab/jimi-hendrix/hey-joe-chords-667667",
+  "bass": null,
+  "notes": "Chords as printed in the source chart (111 chord marks, 7 distinct). Source chart states no capo. Nashville numbers not computed yet — run scripts/numbers.js. No verified bass tab recorded yet."
+}
