@@ -1,8 +1,8 @@
 {
   "site": "Green Mountain Songbook",
   "description": "Standalone songs — verified charts for material outside the Grateful Dead album catalog. Same rules as the album data: every chord checked against a real tab source, with the URL actually read recorded in chordSource, and no lyrics reproduced.",
-  "generated": "2026-11-05",
-  "count": 1006,
+  "generated": "2026-11-22",
+  "count": 1008,
   "songs": [
     {
       "slug": "24-hours-a-day",
@@ -4773,6 +4773,14 @@
       "hasChart": true
     },
     {
+      "slug": "panama-red",
+      "title": "Panama Red",
+      "artist": "New Riders of the Purple Sage",
+      "key": "",
+      "chordCount": 6,
+      "hasChart": true
+    },
+    {
       "slug": "pancho-and-lefty",
       "title": "Pancho And Lefty",
       "artist": "Townes Van Zandt",
@@ -5074,6 +5082,14 @@
       "artist": "The Band",
       "key": "",
       "chordCount": 6,
+      "hasChart": true
+    },
+    {
+      "slug": "rainy-day-women",
+      "title": "Rainy Day Women",
+      "artist": "Bob Dylan",
+      "key": "",
+      "chordCount": 3,
       "hasChart": true
     },
     {
