@@ -1,0 +1,28 @@
+{
+  "slug": "black-throated-wind",
+  "title": "Black-Throated Wind",
+  "sourceTitle": "Black Throated Wind",
+  "artist": "Grateful Dead",
+  "year": null,
+  "key": "E",
+  "instrumental": false,
+  "chords": [
+    "E",
+    "F#m",
+    "D",
+    "A",
+    "C#m",
+    "Bm",
+    "C",
+    "Em",
+    "G",
+    "Esus4",
+    "A7",
+    "Asus4"
+  ],
+  "numbers": [],
+  "links": {},
+  "chordSource": "https://tabs.ultimate-guitar.com/tab/grateful-dead/black-throated-wind-chords-12305",
+  "bass": null,
+  "notes": "Chords as printed in the source chart (158 chord marks, 12 distinct). Source chart states no capo. Nashville numbers not computed yet — run scripts/numbers.js. No verified bass tab recorded yet. Rukind first per the source order, but rukind.com 403s automated fetches and the Wayback Machine has no copy of rukind.com/gdpedia/titles/tab/black-throated-wind (checked 2026-11-23), so this is Ultimate Guitar's Grateful Dead chart."
+}
